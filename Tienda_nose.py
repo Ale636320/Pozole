@@ -26,4 +26,11 @@ class Categoria():
 
         self.lista_productos.append(producto)
 
-        print("hola - Tienda_nose.py:29")
+        print(f"el producto {producto.nombre} se agrego a la lista - Tienda_nose.py:29")
+    
+    def valor_total_categoria(self):
+        suma = 0
+
+        for b in self.lista_producta:
+            suma+=b.precio
+        print(f"el valor total de la categorias es {suma} - Tienda_nose.py:36")

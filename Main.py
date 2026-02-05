@@ -4,7 +4,12 @@ prod1=Producto ("Maruchan", 16, 100)
 
 cat1 = Categoria("Alimentos")
 
-cat1.agregar_producto(prod1)
+list1 = [prod1]
 
-print(cat1.lista_productos)
+for a in list1:
+    cat1.agregar_producto(a)
+
+
+print(cat1.lista_productos[0].precio)
+cat1.valor_total_categoria()
 
